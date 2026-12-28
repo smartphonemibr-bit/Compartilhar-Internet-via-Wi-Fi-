@@ -1,0 +1,6 @@
+{
+  "name": "Roteador Wi-Fi",
+  "description": "Compartilhe internet móvel e conexão Wi-Fi para Wi-Fi com recursos avançados de Wi-Fi 6, quadros protegidos, economia de energia e priorização de tráfego.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

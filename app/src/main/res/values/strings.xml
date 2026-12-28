@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Roteador Wi-Fi</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Painel</string>
+    <string name="nav_devices">Conexões</string>
+    <string name="nav_advanced">Avançado</string>
+
+    <!-- Hero & Status -->
+    <string name="hero_subtitle">Ponte Wi-Fi &amp; Dados Móveis</string>
+    <string name="status_active">Ponte Ativa</string>
+    <string name="status_starting">Iniciando Roteador…</string>
+    <string name="status_inactive">Roteador Desligado</string>
+    <string name="status_error">Erro de Conexão</string>
+    <string name="action_turn_on">Ativar Compartilhamento</string>
+    <string name="action_turn_off">Desativar Roteador</string>
+    <string name="action_open_system_hotspot">Roteador Nativo</string>
+    <string name="action_show_qr">Código QR</string>
+    <string name="action_edit_network">Configurar Rede</string>
+
+    <!-- Upstream Source -->
+    <string name="upstream_section_title">Origem da Internet</string>
+    <string name="upstream_wifi">Wi-Fi Conectado</string>
+    <string name="upstream_cellular">Dados Móveis</string>
+    <string name="upstream_none">Sem Internet Detectada</string>
+    <string name="upstream_mode_wifi_and_mobile">Compartilhando Wi-Fi + Dados Móveis</string>
+    <string name="upstream_mode_mobile_only">Somente Dados Móveis</string>
+
+    <!-- Credentials & Proxy -->
+    <string name="network_credentials_title">Dados da Rede Wi-Fi Direct</string>
+    <string name="label_ssid">Nome da rede (SSID)</string>
+    <string name="label_password">Senha WPA</string>
+    <string name="label_proxy_host">Servidor Proxy</string>
+    <string name="label_proxy_port">Porta</string>
+    <string name="label_copied">Copiado para a área de transferência</string>
+    <string name="label_tap_to_copy">Toque para copiar</string>
+
+    <!-- Advanced Features (Exact User Copy) -->
+    <string name="advanced_section_title">Recursos Avançados</string>
+    <string name="feature_auto_router_title">Roteador automático</string>
+    <string name="feature_auto_router_desc">Ativa a ponte automaticamente quando uma rede Wi-Fi estável estiver disponível para compartilhamento.</string>
+
+    <string name="feature_wifi6_title">Aceitar o padrão Wi-Fi 6</string>
+    <string name="feature_wifi6_desc">Alguns aparelhos não são compatíveis com este padrão e podem apresentar problemas de conexão.</string>
+
+    <string name="feature_pmf_title">Quadros de gerenciamento protegido</string>
+    <string name="feature_pmf_desc">Aumenta a segurança do seu Roteador Wi-Fi. Isso pode impedir a conexão de aparelhos mais antigos.</string>
+
+    <string name="feature_power_saving_title">Modo economia de energia</string>
+    <string name="feature_power_saving_desc">Reduz o uso da bateria analisando o tráfego do seu Roteador Wi-Fi. Isso pode afetar o desempenho de recursos como jogos online ou transmissão de vídeo.</string>
+
+    <string name="feature_wifi_sharing_title">Compartilhamento de Wi-Fi</string>
+    <string name="feature_wifi_sharing_desc">Compartilha a conexão Wi-Fi do seu telefone, além de dados móveis. Esta função estará sempre ativada se o Roteador automático estiver ativado.</string>
+    <string name="feature_wifi_sharing_locked_note">Sempre ativado enquanto o Roteador automático estiver ativo</string>
+
+    <string name="feature_prioritize_traffic_title">Priorizar tráfego</string>
+    <string name="feature_prioritize_traffic_desc">Priorize o tráfego de rede em tempo real, como jogos e videochamadas que não podem atrasar.</string>
+
+    <!-- Hardware & Telemetry -->
+    <string name="hardware_diagnostics_title">Compatibilidade do Hardware</string>
+    <string name="devices_connected_title">Dispositivos &amp; Tráfego</string>
+    <string name="devices_empty_title">Nenhum dispositivo conectado ainda</string>
+    <string name="devices_empty_subtitle">Ative o roteador acima e conecte outros aparelhos usando a rede Wi-Fi Direct ou o Código QR.</string>
+    <string name="guide_title">Como conectar outros aparelhos</string>
+    <string name="guide_step_1">1. No aparelho cliente, abra as configurações de Wi-Fi e conecte-se ao SSID exibido.</string>
+    <string name="guide_step_2">2. Para compartilhar Wi-Fi sem root (Wi-Fi para Wi-Fi), configure o Proxy Manual no aparelho cliente usando o IP e a Porta informados.</string>
+    <string name="guide_step_3">3. Para compartilhar apenas Dados Móveis diretamente sem proxy, use o botão Roteador Nativo do sistema.</string>
+
+    <!-- Permissions & Notifications -->
+    <string name="permission_banner_title">Permissão de Wi-Fi Próximo Necessária</string>
+    <string name="permission_banner_desc">Autorize o acesso a dispositivos Wi-Fi próximos para criar a ponte Wi-Fi Direct e gerenciar conexões.</string>
+    <string name="permission_grant_button">Conceder Permissão</string>
+    <string name="notification_channel_name">Serviço de Roteador Wi-Fi</string>
+    <string name="notification_channel_desc">Mantém o compartilhamento de Wi-Fi e proxy de rede ativos em segundo plano.</string>
+    <string name="notification_title_active">Roteador Wi-Fi Ativo</string>
+    <string name="notification_action_stop">Desligar</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_edit_network_title">Configurar Rede Wi-Fi</string>
+    <string name="dialog_qr_title">Conectar via Código QR</string>
+    <string name="dialog_save">Salvar</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_close">Fechar</string>
+    <string name="error_ssid_invalid">O nome da rede deve ter entre 3 e 32 caracteres.</string>
+    <string name="error_password_invalid">A senha deve ter pelo menos 8 caracteres.</string>
+    <string name="error_port_invalid">Informe uma porta válida (1024–65535).</string>
+</resources>
