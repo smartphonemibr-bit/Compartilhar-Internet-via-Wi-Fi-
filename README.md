@@ -78,3 +78,10 @@ app/src/main/java/com/example/
 ```
 
 > **Nota sobre assinatura:** Arquivos de keystore (`*.jks`, `*.keystore`, `debug.keystore`, `debug.keystore.base64`) e `.env` são ignorados pelo `.gitignore`. Para builds de release em CI/CD, configure as variáveis de ambiente `KEYSTORE_PATH`, `STORE_PASSWORD` e `KEY_PASSWORD`.
+
+## APK automático no GitHub Releases
+
+O repositório inclui o workflow `.github/workflows/build-apk-release.yml`, que compila automaticamente o APK e o publica na aba **Releases** sempre que houver um `push` na branch `main`/`master`, uma tag `v*` ou execução manual na aba **Actions**.
+
+- Por padrão, publica `Roteador-WiFi-debug.apk` (pronto para instalar no Android).
+- Para publicar também `Roteador-WiFi-release.apk` assinado, adicione os secrets `RELEASE_KEYSTORE_BASE64`, `STORE_PASSWORD` e `KEY_PASSWORD` em **Settings → Secrets and variables → Actions**.
